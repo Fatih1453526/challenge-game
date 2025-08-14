@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>لعبة التحديات</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🏆 لعبة التحديات</h1>
+  </header>
+
+  <main>
+    <!-- إضافة أسماء -->
+    <section class="add-player">
+      <input type="text" id="playerName" placeholder="أدخل اسم اللاعب">
+      <button id="addPlayerBtn">➕ إضافة</button>
+    </section>
+
+    <!-- الأسماء الدائمة -->
+    <section>
+      <h2>📌 الأسماء الدائمة</h2>
+      <div id="permanentList" class="player-list"></div>
+    </section>
+
+    <!-- قائمة اللاعبين -->
+    <section>
+      <h2>👥 قائمة اللاعبين</h2>
+      <div id="playersList" class="player-list"></div>
+    </section>
+
+    <!-- أزرار التحكم -->
+    <section class="controls">
+      <button id="startChallengeBtn">🚀 ابدأ التحدي</button>
+    </section>
+
+    <!-- سجل الجولات -->
+    <section>
+      <h2>📜 سجل الجولات</h2>
+      <div id="historyList" class="history"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

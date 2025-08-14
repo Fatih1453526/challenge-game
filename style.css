@@ -1,0 +1,95 @@
+body {
+  font-family: 'Tahoma', sans-serif;
+  background-color: #121212;
+  color: white;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+header {
+  background: linear-gradient(45deg, #ff9800, #e91e63);
+  padding: 20px;
+}
+
+h1, h2 {
+  margin: 10px 0;
+}
+
+.add-player {
+  margin: 15px;
+}
+
+.add-player input {
+  padding: 10px;
+  font-size: 1em;
+  border-radius: 5px;
+  border: none;
+}
+
+.add-player button {
+  padding: 10px 15px;
+  margin-left: 5px;
+  font-size: 1em;
+  background-color: #4caf50;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.player-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 10px;
+}
+
+.player {
+  background: #1e1e1e;
+  padding: 8px 12px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.player button {
+  background: none;
+  border: none;
+  color: gold;
+  cursor: pointer;
+  font-size: 1.2em;
+}
+
+.controls {
+  margin: 15px 0;
+}
+
+.controls button {
+  background-color: #2196f3;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  font-size: 1.1em;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.history {
+  margin: 15px;
+  text-align: center;
+}
+
+.match {
+  margin: 10px 0;
+  padding: 8px;
+  background: #1e1e1e;
+  border-radius: 6px;
+}
+
+.winner {
+  color: gold;
+  font-weight: bold;
+}
